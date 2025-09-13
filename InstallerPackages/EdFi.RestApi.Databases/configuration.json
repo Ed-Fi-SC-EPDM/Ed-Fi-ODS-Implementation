@@ -8,13 +8,17 @@
   "InstallType": "Sandbox",
   "Tenants": {
   },
-  "ApiSettings": {
+  "ApiSettings":
+  {
     "Engine": "SQLServer",
     "ExtensionVersion": "1.1.0",
     "StandardVersion": "5.2.0",
     "PopulatedTemplateDBTimeOutInSeconds": "600",
-    "OdsTokens": [],
-    "Features": [
+    "OdsTokens":
+    [
+    ],
+    "Features":
+    [
       {
         "Name": "OpenApiMetadata",
         "IsEnabled": true
@@ -60,13 +64,15 @@
         "Name": "MultiTenancy"
       }
     ],
-    "ExcludedExtensions": [],
+    "ExcludedExtensions":
+    [
+    ],
     "OdsDatabaseTemplateName": "",
     "DropDatabases": false,
     "MinimalTemplateSuffix": "Ods_Minimal_Template",
     "PopulatedTemplateSuffix": "Ods_Populated_Template",
-    "MinimalTemplateScript": "TPDMCoreMinimalTemplate",
-    "PopulatedTemplateScript": "TPDMCorePopulatedTemplate"
+    "MinimalTemplateScript": "PostgreSqlTPDMCommunityMinimalTemplate",
+    "PopulatedTemplateScript": "PostgreSqlTPDMCommunityPopulatedTemplate"
   },
   "Plugin": {
     "Folder": "./Plugin",

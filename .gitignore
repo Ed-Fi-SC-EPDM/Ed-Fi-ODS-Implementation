@@ -126,3 +126,7 @@ environment.json
 
 #Nunit Test Reports (Pester)
 reportsNUnit/
+
+deploy/development/EdFi.Ods.*/
+deploy/development.zip
+

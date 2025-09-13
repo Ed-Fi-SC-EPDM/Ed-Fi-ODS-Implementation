@@ -1,0 +1,3 @@
+web: (cd EdFi.Ods.WebApi && dotnet EdFi.Ods.WebApi.dll)
+web2: (cd EdFi.Ods.SandboxAdmin && dotnet EdFi.Ods.Sandbox.Admin.dll)
+web3: (cd EdFi.Ods.SwaggerUI && dotnet EdFi.Ods.SwaggerUI.dll)

@@ -1,0 +1,22 @@
+
+{
+    "region" : "us-east-1",
+    "configuration" : "Release",
+    "framework"     : "net8.0",
+    "self-contained" : false,
+    "application"    : "EdFiOdsWebApi",
+    "environment"    : "EdFiOdsWebApi-dev",
+    "enable-xray"    : false,
+    "enhanced-health-type" : "basic",
+    "additional-options"   : "\"aws:autoscaling:launchconfiguration,SecurityGroups\"=\"sg-0523a43bf82f7c472,sg-096b6424f0f0fcdb9\";\"aws:ec2:vpc,Subnets\"=\"subnet-081f5cee809e9b902\";\"aws:ec2:vpc,ELBSubnets\"=\"subnet-081f5cee809e9b902,subnet-056969ac159cbf4de,subnet-0449634191a57b9b4,subnet-063fae548467a4f39,subnet-08b5febd30d14a2ce,subnet-01def2663f3af6e8c\"",
+    "solution-stack"       : "64bit Amazon Linux 2 v2.11.4 running .NET Core",
+    "environment-type"     : "LoadBalanced",
+    "loadbalancer-type"    : "application",
+    "cname"                : "scepdm-edfiodswebapi-dev",
+    "instance-type"        : "m3.xlarge",
+    "key-pair"             : "scepdmkeypair",
+    "health-check-url"     : "/",
+    "instance-profile"     : "aws-elasticbeanstalk-ec2-role",
+    "service-role"         : "aws-elasticbeanstalk-service-role",
+    "proxy-server"         : "nginx"
+}

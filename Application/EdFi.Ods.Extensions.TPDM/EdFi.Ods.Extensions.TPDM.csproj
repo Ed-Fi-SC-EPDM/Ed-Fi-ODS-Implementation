@@ -1,0 +1,81 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>EdFi.Ods.Extensions.TPDM</AssemblyName>
+    <RootNamespace>EdFi.Ods.Extensions.TPDM</RootNamespace>
+    <RestorePackages>true</RestorePackages>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <PackageId>crocusllc.EdFi.Suite3.Ods.Extensions.TPDM.Community.1.2.0.Standard.5.2.0</PackageId>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <DebugSymbols>true</DebugSymbols>
+    <NoWarn>1701;1702;NU5100;NU5123</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <NoWarn>1701;1702;NU5100;NU5123</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="9.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Artifacts\**\Metadata\*.xml">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Content>
+    <Content Include="Artifacts\**\MsSql\*.sql">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Content>
+	<Content Include="Artifacts\**\PgSql\*.sql">
+	  <AutoGen>True</AutoGen>
+	  <DesignTime>True</DesignTime>
+	</Content>
+    <EmbeddedResource Include="Artifacts\**\Schemas\*.xsd">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="EdFi.Ods.Extensions.TPDM.nuspec">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Content>
+    <Content Include="Marker_EdFi_Ods_Extensions_TPDM.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Artifacts\Metadata\**\ApiModel-EXTENSION.json">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="**\*.generated.hbm.xml">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="assemblyMetadata.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Ed-Fi-ODS\Application\EdFi.Common\EdFi.Common.csproj" />
+    <ProjectReference Include="..\..\..\Ed-Fi-ODS\Application\EdFi.Ods.Api\EdFi.Ods.Api.csproj" />
+    <ProjectReference Include="..\..\..\Ed-Fi-ODS\Application\EdFi.Ods.Standard\EdFi.Ods.Standard.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="bin\**" />
+    <Compile Remove="Versions\**" />
+    <EmbeddedResource Remove="bin\**" />
+    <EmbeddedResource Remove="Versions\**" />
+    <None Remove="bin\**" />
+    <None Remove="Versions\**" />
+    <None Remove="bin\Debug\net8.0\EdFi.Ods.Extensions.TPDM.dll" />
+    <None Include="bin\$(Configuration)\net8.0\EdFi.Ods.Extensions.TPDM.dll" Pack="true" PackagePath="1.0.0\%(RecursiveDir)" />
+  </ItemGroup>
+</Project>

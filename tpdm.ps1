@@ -3,7 +3,7 @@
 # The Ed-Fi Alliance licenses this file to you under the Apache License, Version 2.0.
 # See the LICENSE and NOTICES files in the project root for more information.
 
-#requires -modules "path-resolver"
+requires -modules "path-resolver"
 
 Import-Module (Get-RepositoryResolvedPath 'logistics/scripts/modules/packaging/nuget-helper.psm1')
 Import-Module (Get-RepositoryResolvedPath "logistics/scripts/modules/tools/ToolsHelper.psm1")
@@ -22,5 +22,6 @@ $parameters = @{
     excludeVersion  = $true
 }
 $pluginPaths += Get-NuGetPackage @parameters
+#$pluginPaths += "C:\\Users\\Mark\\.nuget\\packages\\edfi.suite3.ods.extensions.tpdm.community.1.1.0.standard.5.2.0"
 
-return $pluginPaths
+#return $pluginPaths

@@ -65,11 +65,11 @@
     "DropDatabases": false,
     "MinimalTemplateSuffix": "Ods_Minimal_Template",
     "PopulatedTemplateSuffix": "Ods_Populated_Template",
-    "MinimalTemplateScript": "PostgreSQLMinimalTemplate",
-    "PopulatedTemplateScript": "PostgreSQLPopulatedTemplate"
+    "MinimalTemplateScript": "PostgreSqlTPDMCommunityMinimalTemplate",
+    "PopulatedTemplateScript": "PostgreSqlTPDMCommunityPopulatedTemplate"
   },
   "Plugin": {
     "Folder": "./Plugin",
-    "Scripts": [ "tpdm" ]
+    "Scripts": []
   }
 }
